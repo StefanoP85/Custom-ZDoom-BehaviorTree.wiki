@@ -3,11 +3,11 @@ Welcome to the Custom-ZDoom-BehaviorTree wiki!
 Some actors have no assets, and I share only the source code, as an example of their capabilities: they can use multiple weapons for instance.
 The following topics describes the elements of this mod.
 
-Event handler TCyberEventHandler
+[Event handler TCyberEventHandler](https://github.com/StefanoP85/Custom-ZDoom-BehaviorTree/wiki/Basic-concepts#event-handler-tcybereventhandler)
 
-Priority queue of targets
+[Priority queue of targets](https://github.com/StefanoP85/Custom-ZDoom-BehaviorTree/wiki/Basic-concepts#priority-queue-of-targets)
 
-Behavior tree
+[Behavior tree](https://github.com/StefanoP85/Custom-ZDoom-BehaviorTree/wiki/Basic-concepts#behavior-tree)
 
 Strategy AI nodes
 
