@@ -9,9 +9,9 @@ The following topics describes the elements of this mod.
 
 [Behavior tree](https://github.com/StefanoP85/Custom-ZDoom-BehaviorTree/wiki/Basic-concepts#behavior-tree)
 
-Strategy AI nodes
+[Strategy AI nodes](https://github.com/StefanoP85/Custom-ZDoom-BehaviorTree/wiki/Strategy-AI-nodes)
 
-Tactical AI nodes
+[Tactical AI nodes](https://github.com/StefanoP85/Custom-ZDoom-BehaviorTree/wiki/Tactical-movement-AI-nodes)
 
-Combat AI nodes
+[Combat AI nodes](https://github.com/StefanoP85/Custom-ZDoom-BehaviorTree/wiki/Combat-AI-nodes)
 
