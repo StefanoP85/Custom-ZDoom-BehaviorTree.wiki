@@ -1,1 +1,32 @@
-To be completed...
+# Tactical movement AI nodes
+These nodes perform the movements of the actors, depending on the "long term" goal defined by the Strategy AI nodes; the actors are allowed to take different directions and "disobey" the **destination** variable, if needed. These nodes defines the "short term" goal and performs the actual movements.
+
+## TCyberBasic_AINode_ChaseMode
+This node exhamines the highest priority target if present, and decides which speed to use; most actors have two speed, "Walk" and "Run", but the Super... actors have three modes without weapons and one mode with weapons.
+* Condition: not in jumping sequence
+* Action: check for surrounding space; check for projectiles; calculate incoming damage estimates for 8 directions
+* Return: SUCCESS if not in jumping sequence, RUNNING otherwise
+
+## TCyberBasic_AINode_Jump
+This node peforms a jump, to avoid incoming damage. I wrote a simple "time to collision" function, that is used in the current position of the actor and in the steps at 8 directions.
+* Condition: all 8 directions have incoming damage estimates higher than a threshold
+* Action: check for surrounding space; check for projectiles; calculate incoming damage estimates for 8 directions; select the direction according to the available space and perform a jump, set next step to current position
+* Return: SUCCESS if jump is being performed, FAILURE otherwise
+
+## TCyberBasic_AINode_CoverZone
+Uses the navmesh, to obtain a cover zone if needed; not implemented yet.
+* Condition: cover zone found from the navmesh and highest priority target is unstoppable or above a parameterized threat threshold
+* Action: set **next step** according to incoming damage and the cover zone location
+* Return: SUCCESS if cover zone found, FAILURE otherwise
+
+## TCyberBasic_AINode_NextMove
+Exhamines the steps in the 8 directions from the current location and chooses the best one.
+* Condition: always
+* Action: set **next step** according to incoming damage, **destination** point and utility distance to visible targets
+* Return: SUCCESS if next step differs from current position, FAILURE if no movement is necessary
+
+## TCyberBasic_AINode_Move
+This node moves the actor.
+* Condition: always
+* Action: move towards the next step; if movecount = 0 then use `TryMove` else `KAI_MoveTowards`; if `TryMove` fails then use `KAI_MoveTowards`
+* Return: SUCCESS
