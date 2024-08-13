@@ -1,5 +1,10 @@
 # Tactical movement AI nodes
 These nodes perform the movements of the actors, depending on the "long term" goal defined by the Strategy AI nodes; the actors are allowed to take different directions and "disobey" the **destination** variable, if needed. These nodes defines the "short term" goal and performs the actual movements.
+Every time the actor moves, it evaluates the spaces in the 8 directions from its current position, with the current angle; the function `UpdateDirSpace` checks for up to 3 steps in these directions, with each steps corresponding to the current "Speed", and the 8 resulting variables are compressed into the `PackedDirSpace` variable (this is more efficient than using 8 integer variables). This is combined with the **time to collision** with the projectiles and other threats in the neighbours, and then the actor chooses the direction with the highest utility and lowest predicted incoming damage.
+
+![Tactics explained](https://github.com/StefanoP85/Custom-ZDoom-BehaviorTree/blob/main/WikiMedia/Tactics.png)
+
+a
 
 ## TCyberBasic_AINode_ChaseMode
 This node exhamines the highest priority target if present, and decides which speed to use; most actors have two speed, "Walk" and "Run", but the Super... actors have three modes without weapons and one mode with weapons.
