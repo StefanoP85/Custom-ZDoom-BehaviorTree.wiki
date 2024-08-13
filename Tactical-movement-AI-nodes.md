@@ -4,7 +4,7 @@ Every time the actor moves, it evaluates the spaces in the 8 directions from its
 
 ![Tactics explained](https://github.com/StefanoP85/Custom-ZDoom-BehaviorTree/blob/main/WikiMedia/Tactics.png)
 
-a
+The actor has a preferred direction, which can be reversed if the available space is not enough to perform a step; this result in circular motions around the targets.
 
 ## TCyberBasic_AINode_ChaseMode
 This node exhamines the highest priority target if present, and decides which speed to use; most actors have two speed, "Walk" and "Run", but the Super... actors have three modes without weapons and one mode with weapons.
