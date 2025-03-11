@@ -32,7 +32,7 @@ Search for damaged vehicles, that need urgent repair measures; this node is used
 * Return: SUCCESS if vehicle found, FAILURE otherwise
 
 ## TCyberBasic_AINode_Goal
-Listen for radio communication from the [Radio](https://github.com/inkoalawetrust/Military-Vehicles-Pack/wiki/Radio) of Inkoalawetrust: not implemented yet.
+Listen for radio communication from the [Radio](https://github.com/inkoalawetrust/Military-Vehicles-Pack/wiki/Radio) of Inkoalawetrust.
 * Condition: radio communication received
 * Action: set goal position to **destination**
 * Return: SUCCESS if goal found, FAILURE otherwise
